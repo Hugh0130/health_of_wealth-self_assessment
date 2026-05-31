@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Intelligent self-assessment of enterprise wealth health and inheritance gap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#C5A880',
+                            light: '#E2D4BF',
+                            dark: '#9A7E56',
+                        },
+                        navy: {
+                            900: '#0F141C',
+                            800: '#161D28',
+                            700: '#222B3A',
+                            600: '#2E3A4E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#090D14] text-gray-200 min-h-screen flex justify-center items-start antialiased">
+
+    <div class="w-full max-w-[420px] min-h-screen bg-[#0F141C] flex flex-col relative shadow-2xl overflow-x-hidden border-x border-navy-800/50">
+        
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-40 bg-gradient-to-b from-gold/5 to-transparent blur-3xl pointer-events-none"></div>
+
+        <div class="flex-1 flex flex-col justify-between p-6 z-10">
+            
+            <div id="page-cover" class="page-container active flex-1 flex flex-col justify-between py-10">
+                <div class="text-center mt-8">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 border border-gold/30 rounded-full bg-gold/5 text-gold text-xs tracking-widest mb-6 uppercase">
+                        Splendid Wealth Advisory
+                    </div>
+                    <h1 class="text-3xl font-extrabold text-white tracking-tight leading-snug">
+                        Corporate wealth health and<br><span class="bg-gradient-to-r from-gold-light via-gold to-gold-dark bg-clip-text text-transparent">Intelligent self-test of inheritance gap</span>
+                    </h1>
+                    <p class="text-gray-400 text-sm mt-4 tracking-wide">
+                        Just 6 questions and generate your exclusive diagnosis report in 1 minute
+                    </p>
+                </div>
+                <div class="my-8 flex justify-center">
+                    <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-gold/40 to-transparent"></div>
+                </div>
+                <div class="mb-6">
+                    <button id="btn-start" class="w-full py-4 px-6 bg-gradient-to-r from-gold-dark to-gold text-navy-900 font-bold rounded-xl shadow-lg shadow-gold/10 hover:brightness-110 active:scale-[0.99] transition duration-200 text-center tracking-wider text-base min-h-[48px]">
+                        Start self-testing
+                    </button>
+                    <p class="text-center text-[11px] text-gray-500 mt-4 leading-relaxed px-4">
+                        * This system ensures the security of your information, and the assessment results are generated based on the top-level architecture logic of the trust
+                    </p>
+                </div>
+            </div>
+
+            <div id="page-q1" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-xs text-gold font-mono tracking-widest">QUESTION 01/06</span>
+                        <div class="w-24 h-1 bg-navy-800 rounded-full overflow-hidden"><div class="bg-gold h-full w-[16.6%]"></div></div>
+                    </div>
+                    <h2 class="text-lg font-bold text-white mb-2">【Isolate assets from debts】</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">Is there a clear legal isolation (such as trust asset protection) between your personal/family assets and the operating funds of your current enterprise or bank loans?</p>
+                    <div class="space-y-3 quiz-options" data-question="q1">
+                        <div data-score="0" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Complete isolation (Corporate debts are borne by the company and will not affect my family property or cash at all)</p>
+                        </div>
+                        <div data-score="5" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Partial isolation (Some personal assets are independent, but many corporate loans are signed and guaranteed by me personally)</p>
+                        </div>
+                        <div data-score="10" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">I have never been isolated (my family's main wealth is tied to the company, or I have taken on a large amount of unlimited guarantee liability for the company in my personal name).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6 mt-auto flex justify-between gap-4">
+                    <button class="btn-prev py-3 bg-transparent border border-navy-700 text-gray-400 rounded-lg text-sm active:bg-navy-800 transition flex-1">back</button>
+                    <button class="btn-next py-3 bg-navy-700 text-gray-200 rounded-lg text-sm active:bg-navy-600 transition flex-1">next</button>
+                </div>
+            </div>
+
+            <div id="page-q2" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-xs text-gold font-mono tracking-widest">QUESTION 02/06</span>
+                        <div class="w-24 h-1 bg-navy-800 rounded-full overflow-hidden"><div class="bg-gold h-full w-[33.3%]"></div></div>
+                    </div>
+                    <h2 class="text-lg font-bold text-white mb-2">【Control rights and succession risks】</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">In the event of an accident involving the founder (this is only a hypothetical scenario), how will the company's equity be handled?</p>
+                    <div class="space-y-3 quiz-options" data-question="q2">
+                        <div data-score="0" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">A complete "Family Trust/Business Succession Plan" has been established. Equity and management rights will be automatically and seamlessly transferred in accordance with the rules, and the company will not be paralyzed</p>
+                        </div>
+                        <div data-score="5" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">If a Will has been made but the children have not yet entered the management team, a lengthy legal inheritance process may be required (which usually takes several months to several years in Malaysia).</p>
+                        </div>
+                        <div data-score="10" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">There is no written plan. At that time, children or partners may need to negotiate, and there is a risk of property disputes or equity dilution</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6 mt-auto flex justify-between gap-4">
+                    <button class="btn-prev py-3 bg-transparent border border-navy-700 text-gray-400 rounded-lg text-sm active:bg-navy-800 transition flex-1">back</button>
+                    <button class="btn-next py-3 bg-navy-700 text-gray-200 rounded-lg text-sm active:bg-navy-600 transition flex-1">next</button>
+                </div>
+            </div>
+
+            <div id="page-q3" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-xs text-gold font-mono tracking-widest">QUESTION 03/06</span>
+                        <div class="w-24 h-1 bg-navy-800 rounded-full overflow-hidden"><div class="bg-gold h-full w-[50%]"></div></div>
+                    </div>
+                    <h2 class="text-lg font-bold text-white mb-2">【Children's Extravagance and wealth preservation】</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">What are you most worried about when passing on your assets to the next generation in the future?</p>
+                    <div class="space-y-3 quiz-options" data-question="q3">
+                        <div data-score="0" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">My children are very outstanding and have plans for inheritance. I'm not worried at all</p>
+                        </div>
+                        <div data-score="10" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Worried that children will lack the ability to manage a huge fortune at one time (such as squandering it, failing in investment, or having their property divided due to marital breakdown)</p>
+                        </div>
+                        <div data-score="5" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Worried that the children have no intention of taking over the business at all, the enterprise will be left unmanaged and assets will be lost in vain</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6 mt-auto flex justify-between gap-4">
+                    <button class="btn-prev py-3 bg-transparent border border-navy-700 text-gray-400 rounded-lg text-sm active:bg-navy-800 transition flex-1">back</button>
+                    <button class="btn-next py-3 bg-navy-700 text-gray-200 rounded-lg text-sm active:bg-navy-600 transition flex-1">next</button>
+                </div>
+            </div>
+
+            <div id="page-q4" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-xs text-gold font-mono tracking-widest">QUESTION 04/06</span>
+                        <div class="w-24 h-1 bg-navy-800 rounded-full overflow-hidden"><div class="bg-gold h-full w-[66.6%]"></div></div>
+                    </div>
+                    <h2 class="text-lg font-bold text-white mb-2">【Risk of enterprise partners】</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">If your enterprise has multiple core partners (Shareholders), is there a mechanism in place to prevent the "personal change" of one partner from affecting the entire company?</p>
+                    <blockquote class="text-[11px] text-gray-400 border-l-2 border-gold/40 pl-2 mb-4 leading-relaxed bg-navy-800/30 p-2 rounded">
+                        Note: If a partner passes away unexpectedly, resulting in his or her shares being owned by a family member who has no knowledge of the business at all, or if a partner gets divorced, resulting in the shares being divided by his or her spouse
+                    </blockquote>
+                    <div class="space-y-3 quiz-options" data-question="q4">
+                        <div data-score="0" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">With a strict Buy-Sell Agreement signed and supported by a trust framework, shares can be automatically repurchased</p>
+                        </div>
+                        <div data-score="5" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">There are only oral agreements or basic articles of association, but no legal isolation plans for these extreme situations</p>
+                        </div>
+                        <div data-score="10" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">I never thought about this issue at all. If a partner gets into trouble, it will directly affect the company's equity structure</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6 mt-auto flex justify-between gap-4">
+                    <button class="btn-prev py-3 bg-transparent border border-navy-700 text-gray-400 rounded-lg text-sm active:bg-navy-800 transition flex-1">back</button>
+                    <button class="btn-next py-3 bg-navy-700 text-gray-200 rounded-lg text-sm active:bg-navy-600 transition flex-1">next</button>
+                </div>
+            </div>
+
+            <div id="page-q5" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-xs text-gold font-mono tracking-widest">QUESTION 05/06</span>
+                        <div class="w-24 h-1 bg-navy-800 rounded-full overflow-hidden"><div class="bg-gold h-full w-[83.3%]"></div></div>
+                    </div>
+                    <h2 class="text-lg font-bold text-white mb-2">【Cross-border and global assets】</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">Does the wealth or business assets under your name include cross-border assets outside Malaysia (such as overseas properties, overseas companies, offshore accounts, etc.)?</p>
+                    <div class="space-y-3 quiz-options" data-question="q5">
+                        <div data-score="0" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Purely domestic assets with no overseas allocation</p>
+                        </div>
+                        <div data-score="10" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">It has a small amount of overseas assets, but all of them are under its own name and no cross-border tax or offshore legal structure planning has been done</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6 mt-auto flex justify-between gap-4">
+                    <button class="btn-prev py-3 bg-transparent border border-navy-700 text-gray-400 rounded-lg text-sm active:bg-navy-800 transition flex-1">back</button>
+                    <button class="btn-next py-3 bg-navy-700 text-gray-200 rounded-lg text-sm active:bg-navy-600 transition flex-1">next</button>
+                </div>
+            </div>
+
+            <div id="page-q6" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-xs text-gold font-mono tracking-widest">QUESTION 06/06</span>
+                        <div class="w-24 h-1 bg-navy-800 rounded-full overflow-hidden"><div class="bg-gold h-full w-[100%]"></div></div>
+                    </div>
+                    <h2 class="text-lg font-bold text-white mb-2">【Perception of market substitutes】</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">Do you currently think that "as long as a Will is made, wealth and business can be safely passed on to the next generation"?</p>
+                    <blockquote class="text-[11px] text-gray-400 border-l-2 border-gold/40 pl-2 mb-4 leading-relaxed bg-navy-800/30 p-2 rounded">
+                        Note: This question is specifically designed to break through the "substitute threat" in the education market
+                    </blockquote>
+                    <div class="space-y-3 quiz-options" data-question="q6">
+                        <div data-score="0" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Knowing the limitations of wills, they cannot prevent the bankruptcy liquidation of enterprises, and when executed, they will be made public and frozen by the government for a period of time</p>
+                        </div>
+                        <div data-score="10" class="option-card p-4 bg-navy-800 border border-navy-700 hover:border-gold/50 rounded-xl cursor-pointer transition min-h-[48px] flex items-center">
+                            <p class="text-sm text-gray-300">Thinking that making a will means everything is fine, they don't know that a will cannot serve the purpose of "asset isolation"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6 mt-auto flex justify-between gap-4">
+                    <button class="btn-prev py-3 bg-transparent border border-navy-700 text-gray-400 rounded-lg text-sm active:bg-navy-800 transition flex-1">back</button>
+                    <button class="btn-next py-3 bg-navy-700 text-gray-200 rounded-lg text-sm active:bg-navy-600 transition flex-1">next</button>
+                </div>
+            </div>
+
+            <div id="page-info" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="text-center mb-6">
+                        <h2 class="text-2xl font-bold text-white tracking-tight">Create your own exclusive profile</h2>
+                        <p class="text-gray-400 text-xs mt-2">The report will be deeply matched with the nature of your enterprise. Please fill in the accurate information</p>
+                    </div>
+                    <form id="infoForm" class="space-y-4 mt-4">
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-1">NAME <span class="text-gold">*</span></label>
+                            <input type="text" id="username" required class="w-full bg-navy-800 border border-navy-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition placeholder-gray-600" placeholder="请输入姓名">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-1">Name of Company <span class="text-gold">*</span></label>
+                            <input type="text" id="company" required class="w-full bg-navy-800 border border-navy-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition placeholder-gray-600" placeholder="请输入完整的企业公司名称">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-1">Phone Number <span class="text-gold">*</span></label>
+                            <input type="tel" id="phone" required class="w-full bg-navy-800 border border-navy-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition placeholder-gray-600" placeholder="例如: 012-3456789">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-1">e-mail <span class="text-gray-500">(可选)</span></label>
+                            <input type="email" id="email" class="w-full bg-navy-800 border border-navy-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition placeholder-gray-600" placeholder="example@domain.com">
+                        </div>
+                        <button type="submit" class="w-full mt-6 py-4 px-6 bg-gradient-to-r from-gold-dark to-gold text-navy-900 font-bold rounded-xl shadow-lg hover:brightness-110 active:scale-[0.99] transition duration-200 text-center tracking-wider text-sm min-h-[48px]">
+                            Check my diagnosis report
+                        </button>
+                    </form>
+                </div>
+                <div class="pt-4 text-center">
+                    <button id="btn-back-to-q6" type="button" class="py-2 bg-transparent text-gray-500 rounded-lg text-xs hover:text-gray-400 transition">return to modify answer</button>
+                </div>
+            </div>
+
+            <div id="page-report" class="page-container flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="text-center border-b border-navy-800 pb-6 mb-6">
+                        <h2 class="text-xl font-bold text-white tracking-wide">Your wealth security diagnosis report</h2>
+                        <p class="text-xs text-gray-400 mt-1" id="report-meta"></p>
+                        <div class="mt-6 inline-flex flex-col items-center justify-center p-4 bg-navy-800/60 border border-navy-700 rounded-2xl min-w-[140px]">
+                            <span class="text-xs text-gray-400 font-medium">Total score for evaluation</span>
+                            <span class="text-4xl font-black text-white my-1 font-mono" id="report-score">0 <span class="text-sm font-normal text-gray-500">/ 60</span></span>
+                            <span id="risk-badge" class="px-3 py-0.5 rounded-full text-xs font-bold tracking-wider mt-1"></span>
+                        </div>
+                    </div>
+                    <div id="report-content" class="space-y-6">
+                        </div>
+                </div>
+
+                <div class="pt-8 mt-10 border-t border-navy-800 space-y-3">
+                    <a id="consult-btn" href="#" class="w-full py-4 px-6 bg-gradient-to-r from-gold-dark to-gold text-navy-900 font-bold rounded-xl shadow-lg hover:brightness-110 active:scale-[0.99] transition duration-200 flex justify-center items-center tracking-wider text-sm min-h-[48px]">
+                        Book an appointment with a dedicated Splendid consultant
+                    </a>
+                    <button id="btn-reset" class="w-full py-3 bg-navy-800 border border-navy-700 text-gray-400 rounded-xl text-sm hover:text-white active:bg-navy-700 transition">
+                        retest
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
